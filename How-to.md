@@ -10,15 +10,11 @@ mvn clean eclipse:eclipse
 mvn clean package
 ```
 
-If using Java 7, add `-Pjre7` option as `mvn -Pjre7 clean package`.
-
 ## To start by mvn command:
 
 ```bash
 mvn clean spring-boot:run
 ```
-
-If using Java 7, add `-Pjre7` option as `mvn -Pjre7 clean spring-boot:run`.
 
 ## To start by runnable war:
 
