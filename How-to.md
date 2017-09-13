@@ -45,3 +45,7 @@ ${CATALINA_HOME}/bin/startup.sh
 * Connection type: Standard (Socket Listen)
 * Host: localhost
 * Port: 9009
+
+## To translate it into your language
+
+Please translate on [crowdin.com](https://crowdin.com/project/easybuggy4sb). It is very easy!
