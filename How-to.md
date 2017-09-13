@@ -46,6 +46,6 @@ ${CATALINA_HOME}/bin/startup.sh
 * Host: localhost
 * Port: 9009
 
-## To translate it into your language
+## To translate EasyBuggy into your language
 
-Please translate on [crowdin.com](https://crowdin.com/project/easybuggy4sb). It is very easy!
+Please use [crowdin.com](https://crowdin.com/project/easybuggy4sb). It is very easy!
