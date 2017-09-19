@@ -1,6 +1,7 @@
 ## To develop on STS:
 
 ```bash
+mvn dependency:sources
 mvn clean eclipse:eclipse
 ```
 
@@ -39,6 +40,10 @@ java -jar ROOT.war --port=9000
 cp ROOT.war ${CATALINA_HOME}/webapps/
 ${CATALINA_HOME}/bin/startup.sh
 ```
+
+## To stop:
+
+Click <kbd>Ctrl</kbd>+<kbd>C</kbd>.
 
 ## To attach a remote debugger:
 
