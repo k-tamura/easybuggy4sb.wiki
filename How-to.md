@@ -11,13 +11,13 @@ mvn clean eclipse:eclipse
 mvn clean package
 ```
 
-## To start by mvn command:
+## To build and startup by mvn command:
 
 ```bash
 mvn clean spring-boot:run
 ```
 
-## To start by runnable war:
+## To startup runnable war:
 
 ```bash
 java -jar ROOT.war
@@ -40,7 +40,7 @@ java -jar ROOT.war --port=9000
 java -jar -Dspring.mail.host=192.168.1.2 -Dspring.mail.port=9925 ROOT.war
 ```
 
-## To start on another container, for example Tomcat:
+## To startup on another container, for example Tomcat:
 
 ```bash
 cp ROOT.war ${CATALINA_HOME}/webapps/
