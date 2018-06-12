@@ -34,6 +34,12 @@ w/ JVM options:
 java -jar ROOT.war --port=9000
 ```
 
+## To change properties and start by runnable war:
+
+```bash
+java -jar -Dspring.mail.host=192.168.1.2 -Dspring.mail.port=9925 ROOT.war
+```
+
 ## To start by another container, for example Tomcat:
 
 ```bash
