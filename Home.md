@@ -44,7 +44,7 @@ EasyBuggy Boot can reproduce the following problems:
 	 - Sensitive Information Disclosure
 	 - CSRF (Cross-Site Request Forgery)
 	 - Clickjacking
-	 - CSS Injection
+	 - XPath Injection
 	 - XEE (XML Entity Expansion)
 	 - XXE (XML External Entity)
 	 - ReDoS (Regular Expression Denial of Service)
