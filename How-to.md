@@ -139,4 +139,4 @@ EasyBuggy Boot exposes debug port **9009** (both under Docker Compose and with t
 
 ## Translate EasyBuggy into your language
 
-Please create messages_**.properties for your language or use [crowdin.com](https://crowdin.com/project/easybuggy4sb). It is very easy!
+Please create messages_**.properties for your language or use [crowdin.com](https://crowdin.com/project/easybuggy4sb).
